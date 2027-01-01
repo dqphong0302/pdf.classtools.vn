@@ -34,7 +34,7 @@ const listeners = new Set<() => void>();
 function apply({ theme, locale }: Preferences) {
   document.documentElement.dataset.theme = theme;
   document.documentElement.lang = locale;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#10162d' : '#f7f5ef');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#10162d' : '#faf8f5');
 }
 apply(state);
 
