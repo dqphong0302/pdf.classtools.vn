@@ -208,7 +208,7 @@ export function ToolShell({ children }: ToolShellProps) {
       </main>
 
       <footer className="tool-app-footer">
-        <p className="pd-eco-line">Hệ sinh thái của ThS. Đặng Quốc Phong: <a href="https://phongdang.io.vn" target="_blank" rel="noopener noreferrer">phongdang.io.vn</a> · <a href="https://classtools.vn" target="_blank" rel="noopener noreferrer">classtools.vn</a></p>
+        <p className="pd-eco-line">Hệ sinh thái của ThS. Đặng Quốc Phong: <a href="https://phongdang.io.vn" target="_blank" rel="noopener noreferrer">phongdang.io.vn</a> · ClassTools.vn</p>
         <div className="ct-container">
           <span>ClassTools.vn</span>
           <span className="footer-privacy">
